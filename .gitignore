@@ -1,0 +1,11 @@
+# Generated 3D meshes
+*.stl
+*.STL
+
+# macOS metadata
+.DS_Store
+
+# OpenSCAD backup and temporary files
+*.scad~
+*.tmp
+

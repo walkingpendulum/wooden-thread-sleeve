@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+ <title id="title">Cutaway of a closed threaded sleeve with spherical cap</title><desc id="desc">Sectioned hex sleeve labels body and dome heights, wall and cap thickness, flat cavity ceiling, hex-to-round transition, chamfer, thread entry, and open versus closed alternatives.</desc>
+ <defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8 0L0 4l8 4z" fill="#e4572e"/></marker><pattern id="cut" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#d7a56d"/><path d="M0 0v12" stroke="#9b6839" stroke-width="3"/></pattern><style>.h{font:700 29px sans-serif;fill:#17212b}.t{font:600 19px sans-serif;fill:#17212b}.s{font:16px sans-serif;fill:#394956}.d{stroke:#e4572e;stroke-width:3;fill:none;marker-start:url(#a);marker-end:url(#a)}.l{stroke:#e4572e;stroke-width:3;fill:none}</style></defs>
+ <rect width="1200" height="760" fill="#f8fafb"/><text x="40" y="50" class="h">Finished sleeve cutaway</text>
+ <!-- section: outside dome and hex body, cavity cut away -->
+ <path d="M250 640L205 600V300L250 260h65C330 125 470 65 585 260h65l45 40v300l-45 40H520V350H390v290z" fill="url(#cut)" stroke="#654321" stroke-width="4"/>
+ <path d="M390 640v-60l25-25-25-32 25-32-25-32 25-32-25-32 25-45h105v290z" fill="#f8fafb" stroke="#2878b5" stroke-width="4"/>
+ <line x1="390" y1="350" x2="520" y2="350" stroke="#2878b5" stroke-width="5"/><text x="425" y="330" class="t">flat cavity ceiling</text>
+ <line x1="735" y1="640" x2="735" y2="260" class="d"/><text x="755" y="445" class="t">Sleeve/body height</text><text x="755" y="470" class="s">functional threaded body</text>
+ <line x1="735" y1="260" x2="735" y2="95" class="d"/><text x="755" y="165" class="t">Dome height</text><text x="755" y="190" class="s">added above body</text>
+ <line x1="650" y1="500" x2="520" y2="500" class="d"/><text x="665" y="507" class="t">Wall thickness</text>
+ <line x1="395" y1="605" x2="425" y2="575" class="d"/><path d="M380 650L425 605" class="l"/><text x="160" y="700" class="t">45° entry chamfer</text><text x="160" y="725" class="s">Thread entry side (print-bed side)</text>
+ <line x1="455" y1="350" x2="455" y2="260" class="d"/><text x="475" y="290" class="t">Cap thickness</text>
+ <path d="M205 300Q450 245 695 300" class="l"/><text x="52" y="250" class="t">Hex → round transition height</text><path d="M265 260L180 235" class="l"/>
+ <g transform="translate(810 270)"><rect width="340" height="190" rx="12" fill="#eef3f7"/><text x="20" y="35" class="t">Exterior sizing</text><circle cx="75" cy="105" r="50" fill="none" stroke="#654321" stroke-width="4"/><polygon points="225,55 285,55 320,105 285,155 225,155 190,105" fill="none" stroke="#654321" stroke-width="4"/><text x="34" y="178" class="s">Round: radius</text><text x="184" y="178" class="s">Hex: across flats</text></g>
+ <g transform="translate(810 500)"><rect width="340" height="160" rx="12" fill="#eef3f7"/><text x="20" y="35" class="t">End choice</text><path d="M40 130V65h90v65" fill="none" stroke="#654321" stroke-width="10"/><text x="39" y="151" class="s">Open: through hole</text><path d="M205 130V65h90v65M205 65h90" fill="none" stroke="#654321" stroke-width="10"/><text x="205" y="151" class="s">Closed: roof</text></g>
+</svg>
